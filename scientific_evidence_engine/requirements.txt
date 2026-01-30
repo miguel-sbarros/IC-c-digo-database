@@ -1,0 +1,8 @@
+# Scientific Evidence Engine — V1 (compatível com Pydantic v1)
+pydantic>=1.0,<3
+requests>=2.28
+pymupdf>=1.23
+langchain-text-splitters>=0.2
+python-dotenv>=1.0
+pytest>=7.0
+openai>=1.0
